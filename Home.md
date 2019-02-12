@@ -2,7 +2,7 @@
 
 連絡用Slack：https://ahclab.slack.com/messages/C1V4WH0NQ/whats_new/  
 
-レク費管理:URL  
+レク費管理: https://docs.google.com/spreadsheets/d/1wxHqobiF51LVHy6FjDQxmOoCYO6iPrlG-ygl0a-sL_I/edit?usp=sharing  
 メンバー
 　Phd:叶さん  
 　M2：西村さん、宇城さん  
