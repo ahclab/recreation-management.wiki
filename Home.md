@@ -3,6 +3,10 @@
 連絡用Slack：https://ahclab.slack.com/messages/C1V4WH0NQ/whats_new/  
 
 レク費管理:URL  
+メンバー
+　Phd:叶さん、
+　M2：西村さん、宇城さん
+　M1：林さん、田中Sさん、岡本さん
 1年のイベントスケジュール  
 　5月　新入生歓迎会BBQ  
 　8月　夏季合宿  
