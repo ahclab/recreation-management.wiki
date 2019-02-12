@@ -1,4 +1,5 @@
-レクレーション係の仕事について
+レクレーション係の仕事について　　
+
 連絡用Slack：https://ahclab.slack.com/messages/C1V4WH0NQ/whats_new/
 レク費管理:URL
 1年のイベントスケジュール
